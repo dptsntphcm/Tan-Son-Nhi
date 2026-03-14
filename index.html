@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Văn phòng Đoàn phường</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f7fb;
+      color: #222;
+    }
+    header {
+      background: #2563eb;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    nav {
+      background: #1e293b;
+      text-align: center;
+      padding: 12px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Văn phòng Đoàn phường</h1>
+    <p>Trang thông tin điện tử</p>
+  </header>
+
+  <nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#hoatdong">Hoạt động</a>
+    <a href="#lienhe">Liên hệ</a>
+  </nav>
+
+  <div class="container">
+    <div class="box" id="gioithieu">
+      <h2>Giới thiệu</h2>
+      <p>Chào mừng đến với trang thông tin của Văn phòng Đoàn phường.</p>
+      <button onclick="hello()">Bấm vào đây</button>
+      <p id="demo"></p>
+    </div>
+
+    <div class="box" id="hoatdong">
+      <h2>Hoạt động</h2>
+      <p>Cập nhật thông tin về các hoạt động, phong trào và chương trình của Đoàn phường.</p>
+    </div>
+
+    <div class="box" id="lienhe">
+      <h2>Liên hệ</h2>
+      <p>Email: vanphongdoanphuong@example.com</p>
+      <p>Địa chỉ: Văn phòng Đoàn phường</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Văn phòng Đoàn phường
+  </footer>
+
+  <script>
+    function hello() {
+      document.getElementById("demo").innerText = "Bạn đã bấm nút thành công!";
+    }
+  </script>
+</body>
+</html>
